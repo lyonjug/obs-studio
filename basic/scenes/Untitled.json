@@ -9,7 +9,7 @@
   "name": "Untitled",
   "sources": [
     {
-      "prev_ver": 486604801,
+      "prev_ver": 503316481,
       "name": "Audio Input Capture (PulseAudio)",
       "uuid": "13977fe0-a05f-4096-a17a-586007832729",
       "id": "pulse_input_capture",
@@ -40,7 +40,7 @@
       "private_settings": {},
       "filters": [
         {
-          "prev_ver": 486604801,
+          "prev_ver": 503316481,
           "name": "Noise Suppression",
           "uuid": "b7e81c7a-3b71-40cb-bad1-ea2f2f4c864b",
           "id": "noise_suppress_filter",
@@ -64,7 +64,7 @@
           "private_settings": {}
         },
         {
-          "prev_ver": 486604801,
+          "prev_ver": 503316481,
           "name": "Compressor",
           "uuid": "61d31ee6-695a-4ad6-86b3-acae7f7de3ca",
           "id": "compressor_filter",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "prev_ver": 486604801,
+      "prev_ver": 503316481,
       "name": "Scene",
       "uuid": "2eb963fd-3d21-4d2b-98d7-febf97ae799a",
       "id": "scene",
@@ -228,12 +228,12 @@
       "push-to-talk-delay": 0,
       "hotkeys": {
         "OBSBasic.SelectScene": [],
-        "libobs.show_scene_item.Audio Input Capture (PulseAudio)": [],
-        "libobs.hide_scene_item.Audio Input Capture (PulseAudio)": [],
-        "libobs.show_scene_item.Video Capture Device (V4L2)": [],
-        "libobs.hide_scene_item.Video Capture Device (V4L2)": [],
-        "libobs.show_scene_item.Image": [],
-        "libobs.hide_scene_item.Image": []
+        "libobs.show_scene_item.1": [],
+        "libobs.hide_scene_item.1": [],
+        "libobs.show_scene_item.2": [],
+        "libobs.hide_scene_item.2": [],
+        "libobs.show_scene_item.3": [],
+        "libobs.hide_scene_item.3": []
       },
       "deinterlace_mode": 0,
       "deinterlace_field_order": 0,
@@ -241,7 +241,7 @@
       "private_settings": {}
     },
     {
-      "prev_ver": 486604801,
+      "prev_ver": 503316481,
       "name": "Video Capture Device (V4L2)",
       "uuid": "e2cd61eb-3c24-4723-a09e-cde0b33238f3",
       "id": "v4l2_input",
@@ -270,7 +270,7 @@
       "private_settings": {}
     },
     {
-      "prev_ver": 486604801,
+      "prev_ver": 503316481,
       "name": "Image",
       "uuid": "10139bb5-48ba-43dd-bb04-517897107ec1",
       "id": "image_source",
@@ -324,8 +324,7 @@
   "scaling_off_x": 0.0,
   "scaling_off_y": 0.0,
   "virtual-camera": {
-    "type": 0,
-    "internal": 0
+    "type2": 3
   },
   "modules": {
     "scripts-tool": [],
