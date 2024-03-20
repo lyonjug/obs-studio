@@ -9,7 +9,7 @@
   "name": "Untitled",
   "sources": [
     {
-      "prev_ver": 503316481,
+      "prev_ver": 503382016,
       "name": "Audio Input Capture (PulseAudio)",
       "uuid": "13977fe0-a05f-4096-a17a-586007832729",
       "id": "pulse_input_capture",
@@ -40,7 +40,7 @@
       "private_settings": {},
       "filters": [
         {
-          "prev_ver": 503316481,
+          "prev_ver": 503382016,
           "name": "Noise Suppression",
           "uuid": "b7e81c7a-3b71-40cb-bad1-ea2f2f4c864b",
           "id": "noise_suppress_filter",
@@ -64,7 +64,7 @@
           "private_settings": {}
         },
         {
-          "prev_ver": 503316481,
+          "prev_ver": 503382016,
           "name": "Compressor",
           "uuid": "61d31ee6-695a-4ad6-86b3-acae7f7de3ca",
           "id": "compressor_filter",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "prev_ver": 503316481,
+      "prev_ver": 503382016,
       "name": "Scene",
       "uuid": "2eb963fd-3d21-4d2b-98d7-febf97ae799a",
       "id": "scene",
@@ -116,6 +116,7 @@
             "align": 5,
             "bounds_type": 0,
             "bounds_align": 0,
+            "bounds_crop": false,
             "bounds": {
               "x": 0.0,
               "y": 0.0
@@ -154,6 +155,7 @@
             "align": 5,
             "bounds_type": 0,
             "bounds_align": 0,
+            "bounds_crop": false,
             "bounds": {
               "x": 0.0,
               "y": 0.0
@@ -192,6 +194,7 @@
             "align": 5,
             "bounds_type": 0,
             "bounds_align": 0,
+            "bounds_crop": false,
             "bounds": {
               "x": 0.0,
               "y": 0.0
@@ -241,13 +244,13 @@
       "private_settings": {}
     },
     {
-      "prev_ver": 503316481,
+      "prev_ver": 503382016,
       "name": "Video Capture Device (V4L2)",
       "uuid": "e2cd61eb-3c24-4723-a09e-cde0b33238f3",
       "id": "v4l2_input",
       "versioned_id": "v4l2_input",
       "settings": {
-        "device_id": "/dev/video4",
+        "device_id": "/dev/video0",
         "input": 0,
         "pixelformat": 1196444237,
         "resolution": 83886800
@@ -270,7 +273,7 @@
       "private_settings": {}
     },
     {
-      "prev_ver": 503316481,
+      "prev_ver": 503382016,
       "name": "Image",
       "uuid": "10139bb5-48ba-43dd-bb04-517897107ec1",
       "id": "image_source",
